@@ -1,0 +1,14 @@
+,Türkiye,Labels stable,Labels changed,International,TR_two,INT_two,TR_24
+pairs,25,17,8,157,25,157,25
+main,161,69,92,276,146,255,58
+combined,120,83,37,200,131,262,23
+removed,101,27,74,229,83,197,49
+common,60,42,18,47,63,58,9
+gained,60,41,19,153,68,204,14
+union,221,110,111,429,214,459,72
+different,20,12,8,136,19,143,19
+equal,7,6,1,41,6,37,10
+equal_different,2,1,1,20,0,23,4
+both_empty,0,0,0,17,0,12,4
+lower,9,3,6,73,8,61,13
+higher,9,8,1,43,11,59,2

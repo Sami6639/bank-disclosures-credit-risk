@@ -1,0 +1,107 @@
+mode,target,bank,actual,financial,base,A,U,year,market,group,G,combined_count,post,k,rank_financial,sel_financial,rank_A,sel_A,rank_U,sel_U,rank_base,sel_base,decision,positive,rise,zero
+rolling,2023,ABC,-4,-12.13243487,-12.43987393,-11.93298313,-12.76887776,2021,China,initial,2,1,-4,9,14,False,25,False,22,False,16,False,neither,0,False,0
+rolling,2023,ABS,76,-21.03674981,-5.548703506,2.533893013,-3.33424717,2021,South Africa,initial,5,3,76,9,29,False,1,True,2,True,1,True,both,76,True,0
+rolling,2023,BCA,20,-28.25547445,-30.34911534,-29.77492595,-30.21368027,2021,Indonesia,initial,1,1,20,9,33,False,34,False,33,False,33,False,neither,20,True,0
+rolling,2023,BCM,-2,-11.89183763,-11.50251718,-4.832897242,-10.25992678,2021,China,initial,4,2,-2,9,12,False,10,False,17,False,15,False,neither,0,False,0
+rolling,2023,BCQ,-4,-9.959024052,-10.3456492,-13.93897076,-8.983641819,2021,China,initial,0,2,-4,9,8,True,28,False,12,False,14,False,neither,0,False,0
+rolling,2023,BGZ,21,-9.061384051,-8.172872837,0.3525951659,-5.292024625,2021,China,initial,4,3,21,9,5,True,4,True,3,True,11,False,both,21,True,0
+rolling,2023,BJJ,27,-10.0569127,-7.870437282,-5.577081838,-9.896750449,2021,China,initial,2,0,27,9,9,True,11,False,15,False,7,True,neither,27,True,0
+rolling,2023,BMRI,-86,-23.52781929,-32.11946375,-32.73389881,-31.51992707,2021,Indonesia,initial,1,1,-86,9,31,False,35,False,34,False,34,False,neither,0,False,0
+rolling,2023,BOC,-5,-13.33316569,-13.6510974,-11.34460486,-14.0572703,2021,China,initial,3,1,-5,9,18,False,23,False,23,False,21,False,neither,0,False,0
+rolling,2023,BOM,6,-35.00701337,-22.42007062,-23.09061494,-19.73445911,2021,Oman,latest,1,3,6,9,34,False,32,False,30,False,31,False,neither,6,True,0
+rolling,2023,BPE,-76,-12.72181399,-16.67329342,-10.44271782,-17.71960695,2021,Italy,earlier_addition,3,0,-76,9,16,False,22,False,29,False,29,False,neither,0,False,0
+rolling,2023,BTJ,-14,-11.05317766,-6.637095333,1.321265563,-7.183525925,2021,China,initial,4,1,-14,9,11,False,2,True,6,True,3,True,both,0,False,0
+rolling,2023,BZZ,-1,-16.3316305,-13.04087534,-9.373460119,-14.93717905,2021,China,initial,2,0,-1,9,27,False,19,False,24,False,17,False,neither,0,False,0
+rolling,2023,CBH,2,-9.776465789,-7.979357616,-11.52161246,-8.260076364,2021,China,initial,0,1,2,9,7,True,24,False,10,False,10,False,neither,2,True,0
+rolling,2023,CCB,-1,-13.44144924,-13.32753882,-16.6464285,-10.4694527,2021,China,initial,1,3,-1,9,20,False,29,False,18,False,19,False,neither,0,False,0
+rolling,2023,CHB,-2,-8.889365985,-7.223332918,-13.8947723,-8.068673476,2021,Taiwan,initial,1,1,-2,9,4,True,27,False,8,True,4,True,enter,0,False,0
+rolling,2023,CIT,-9,-11.95855451,-13.68397693,-6.522359013,-7.347571882,2021,China,initial,4,5,-9,9,13,False,14,False,7,True,22,False,enter,0,False,0
+rolling,2023,CMB,-1,-13.05421495,-14.86571603,-8.846787926,-16.81066273,2021,China,initial,4,0,-1,9,17,False,16,False,28,False,24,False,neither,0,False,0
+rolling,2023,CMS,-20,-12.13750063,-15.13156416,-3.516642812,-11.86014422,2021,China,initial,5,3,-20,9,15,False,6,True,20,False,25,False,exit,0,False,0
+rolling,2023,CZB,-3,-10.63004462,-7.526778441,-3.42429536,-3.153461225,2021,China,initial,3,4,-3,9,10,False,5,True,1,True,5,True,both,0,False,0
+rolling,2023,FITB,13,-13.95946922,-15.81777351,-9.198923334,-16.16397337,2021,United States,latest,4,1,13,9,21,False,18,False,26,False,26,False,neither,13,True,0
+rolling,2023,HRB,-2,-15.00441093,-9.808716631,-5.825878338,-10.19101536,2021,China,initial,2,1,-2,9,24,False,12,False,16,False,13,False,neither,0,False,0
+rolling,2023,ICBC,-2,-14.26645385,-13.36510942,-8.947160823,-12.05768556,2021,China,initial,3,2,-2,9,22,False,17,False,21,False,20,False,neither,0,False,0
+rolling,2023,ISP,0,-8.456567448,-22.45102786,-13.66565724,-23.21466845,2021,Italy,earlier_addition,4,0,0,9,3,True,26,False,31,False,32,False,neither,0,False,0
+rolling,2023,JSB,-2,-9.556433944,-8.643544867,-7.564755201,-8.800053739,2021,China,initial,1,1,-2,9,6,True,15,False,11,False,12,False,neither,0,False,0
+rolling,2023,MAY,-54,-35.09835624,-36.67299521,-29.51326375,-36.41287889,2021,Indonesia,initial,4,1,-54,9,35,False,33,False,35,False,35,False,neither,0,False,0
+rolling,2023,NBK,-4,-22.96867534,-13.29560625,-9.521035417,-9.332445314,2021,Kuwait,initial,3,4,-4,9,30,False,20,False,14,False,18,False,neither,0,False,0
+rolling,2023,NLB,-30,-16.21502113,-15.88301257,-4.658431648,-11.19927897,2021,Slovenia,earlier_addition,5,4,-30,9,26,False,9,True,19,False,27,False,exit,0,False,0
+rolling,2023,PNC,7,-13.38099702,-15.96756381,-18.80117756,-16.03326223,2021,United States,latest,0,1,7,9,19,False,30,False,25,False,28,False,neither,7,True,0
+rolling,2023,QDB,-3,-6.218041093,-5.959906224,-3.676594065,-6.322712307,2021,China,initial,2,1,-3,9,2,True,7,True,5,True,2,True,both,0,False,0
+rolling,2023,SJ,-54,-14.28667792,-7.967156221,-6.333037575,-8.228285976,2021,China,initial,1,1,-54,9,23,False,13,False,9,True,8,True,enter,0,False,0
+rolling,2023,TBC,-20,-26.70867658,-22.158777,-20.85596504,-24.36908797,2021,United Kingdom,earlier_addition,3,0,-20,9,32,False,31,False,32,False,30,False,neither,0,False,0
+rolling,2023,TFC,8,-18.85850759,-14.42579518,-4.427489081,-16.74714515,2021,United States,latest,5,0,8,9,28,False,8,True,27,False,23,False,exit,8,True,0
+rolling,2023,TWB,-2,-5.613954253,-7.858880554,-9.701335603,-5.300810641,2021,Taiwan,initial,3,3,-2,9,1,True,21,False,4,True,6,True,enter,0,False,0
+rolling,2023,UOB,-10,-15.81119685,-7.972479269,1.166183692,-9.022342805,2021,Singapore,initial,6,1,-10,9,25,False,3,True,13,False,9,True,exit,0,False,0
+rolling,2024,ABC,-3,-7.409508432,-12.30624093,-15.4161851,-13.51368948,2022,China,initial,1,1,-3,10,13,False,23,False,19,False,19,False,neither,0,False,0
+rolling,2024,ADCB,-69,-37.84670462,-21.32214727,-19.64128869,-23.44834436,2022,United Arab Emirates,initial,1,0,-69,10,35,False,29,False,30,False,30,False,neither,0,False,0
+rolling,2024,BCA,-10,-34.56670735,-37.63165246,-40.4225156,-42.44306206,2022,Indonesia,initial,2,0,-10,10,34,False,36,False,36,False,35,False,neither,0,False,0
+rolling,2024,BCM,-2,-7.66141532,-13.42898917,-14.62682234,-17.63877134,2022,China,initial,2,0,-2,10,14,False,22,False,27,False,22,False,neither,0,False,0
+rolling,2024,BCQ,-9,-5.482229322,-8.47917902,-12.98421838,-0.888749062,2022,China,initial,0,4,-9,10,6,True,19,False,3,True,14,False,enter,0,False,0
+rolling,2024,BDMN,-30,-65.90369236,-42.74507622,-43.81338083,-47.70765035,2022,Indonesia,initial,3,0,-30,10,39,False,37,False,37,False,37,False,neither,0,False,0
+rolling,2024,BGZ,4,-8.715994244,-2.078574323,-5.517812019,-6.492276677,2022,China,initial,0,0,4,10,16,False,7,True,6,True,1,True,both,4,True,0
+rolling,2024,BMRI,-5,-24.59738714,-44.93923821,-45.87174047,-48.35385201,2022,Indonesia,initial,2,0,-5,10,32,False,38,False,38,False,38,False,neither,0,False,0
+rolling,2024,BOC,-2,-11.93042861,-16.83288115,-18.86686648,-12.14469145,2022,China,initial,2,3,-2,10,24,False,27,False,15,False,27,False,neither,0,False,0
+rolling,2024,BOM,8,-51.65293542,-18.29128835,-21.65313358,-16.25925337,2022,Oman,latest,1,2,8,10,38,False,32,False,24,False,28,False,neither,8,True,0
+rolling,2024,BPE,-3,-10.85052799,-26.04609629,-18.552604,-24.72240467,2022,Italy,earlier_addition,3,1,-3,10,21,False,26,False,31,False,32,False,neither,0,False,0
+rolling,2024,BTJ,0,-7.283266633,-10.05784863,-10.06714061,-11.33711602,2022,China,initial,2,1,0,10,12,False,13,False,12,False,15,False,neither,0,False,0
+rolling,2024,BTPN,110,-45.33370785,-33.17623708,-26.62764684,-29.56052699,2022,Indonesia,initial,6,3,110,10,36,False,33,False,33,False,34,False,neither,110,True,0
+rolling,2024,BZZ,-8,-13.95294121,-4.984222863,-2.553465665,-9.089020967,2022,China,initial,2,0,-8,10,28,False,5,True,8,True,5,True,both,0,False,0
+rolling,2024,CBH,-2,-5.840872811,-5.716016698,2.192566607,-3.699155658,2022,China,initial,4,2,-2,10,9,True,2,True,4,True,6,True,both,0,False,0
+rolling,2024,CCB,-3,-10.45673585,-19.20153256,-20.49543164,-23.09073782,2022,China,initial,2,0,-3,10,20,False,31,False,29,False,29,False,neither,0,False,0
+rolling,2024,CEB,0,-7.987258312,-8.204310706,-4.824976187,-9.653111028,2022,China,initial,3,1,0,10,15,False,6,True,10,True,13,False,both,0,False,0
+rolling,2024,CHB,-2,-0.3268697826,-7.973520833,-10.16311911,-12.77460303,2022,Taiwan,initial,3,0,-2,10,2,True,14,False,16,False,12,False,neither,0,False,0
+rolling,2024,CIT,-2,-9.086890652,-12.57938815,-11.8719702,-13.68012338,2022,China,initial,2,1,-2,10,17,False,16,False,20,False,20,False,neither,0,False,0
+rolling,2024,CMB,0,-10.30132488,-15.07490357,-18.44150827,-19.62517792,2022,China,initial,1,0,0,10,19,False,25,False,28,False,24,False,neither,0,False,0
+rolling,2024,CMS,-1,-9.868154198,-15.86202302,-14.06555595,-13.86318389,2022,China,initial,2,2,-1,10,18,False,20,False,21,False,26,False,neither,0,False,0
+rolling,2024,FITB,14,-5.505578333,-6.540064843,-8.564550187,-11.4024996,2022,United States,latest,1,0,14,10,7,True,9,True,13,False,7,True,exit,14,True,0
+rolling,2024,HRB,-3,-13.00916662,-12.64464164,-9.374405796,-13.34396598,2022,China,initial,2,1,-3,10,26,False,12,False,18,False,21,False,neither,0,False,0
+rolling,2024,ICBC,-2,-11.53284125,-12.05239722,-12.39617151,-16.32688952,2022,China,initial,2,0,-2,10,23,False,17,False,25,False,18,False,neither,0,False,0
+rolling,2024,ISP,0,-5.557417981,-38.31107082,-37.36025884,-40.47204574,2022,Italy,earlier_addition,1,0,0,10,8,True,34,False,35,False,36,False,neither,0,False,0
+rolling,2024,JSB,-1,-6.377025292,-3.849576439,-0.6804350297,-4.825359425,2022,China,initial,2,1,-1,10,11,False,4,True,5,True,3,True,both,0,False,0
+rolling,2024,LEU,-35,-2.034010472,-14.07055198,-19.82643822,-15.43235004,2022,Israel,initial,0,1,-35,10,3,True,30,False,23,False,23,False,neither,0,False,0
+rolling,2024,MAY,-24,-50.40839011,-49.91102647,-54.51055366,-53.11944776,2022,Indonesia,initial,1,0,-24,10,37,False,39,False,39,False,39,False,neither,0,False,0
+rolling,2024,NBK,-4,-24.55204874,-7.794794135,4.468411749,-13.04614521,2022,Kuwait,initial,7,0,-4,10,31,False,1,True,17,False,11,False,exit,0,False,0
+rolling,2024,NLB,10,-15.11505385,-23.97356794,-19.41579584,-25.04458968,2022,Slovenia,earlier_addition,4,1,10,10,30,False,28,False,32,False,31,False,neither,10,True,0
+rolling,2024,OCBC,-10,-11.10819439,-15.37083028,-12.83286422,-17.09588277,2022,Singapore,initial,4,1,-10,10,22,False,18,False,26,False,25,False,neither,0,False,0
+rolling,2024,PNC,5,-5.901166409,-11.29854539,-8.583456867,-10.06306103,2022,United States,latest,3,2,5,10,10,True,10,True,11,False,17,False,exit,5,True,0
+rolling,2024,QDB,-4,-2.771601592,-6.73453022,-8.896282367,-8.11693637,2022,China,initial,1,1,-4,10,4,True,11,False,7,True,8,True,enter,0,False,0
+rolling,2024,SJ,0,-14.31621419,-2.917317781,0.3456121811,-0.09114328798,2022,China,initial,1,2,0,10,29,False,3,True,2,True,2,True,both,0,False,0
+rolling,2024,TBC,20,-29.78479017,-27.72162975,-37.97626085,-31.93051805,2022,United Kingdom,earlier_addition,0,0,20,10,33,False,35,False,34,False,33,False,neither,20,True,0
+rolling,2024,TFC,3,-13.41996301,-4.8580269,-7.475540102,1.32974268,2022,United States,latest,2,4,3,10,27,False,8,True,1,True,4,True,both,3,True,0
+rolling,2024,TWB,-1,2.125537812,-10.95392067,-16.99578214,-15.32005113,2022,Taiwan,initial,2,0,-1,10,1,True,24,False,22,False,16,False,neither,0,False,0
+rolling,2024,UBT,-5,-3.265010285,-7.225520059,-14.40047255,-9.259343853,2022,Taiwan,initial,1,1,-5,10,5,True,21,False,9,True,9,True,enter,0,False,0
+rolling,2024,UOB,0,-12.4158056,-7.415077079,-11.0688366,-11.859482,2022,Singapore,initial,2,0,0,10,25,False,15,False,14,False,10,True,neither,0,False,0
+rolling,2025,ABC,-3,-2.608143239,-8.193542795,-12.46656767,-7.54838817,2023,China,initial,0,2,-3,8,7,True,15,False,15,False,16,False,neither,0,False,0
+rolling,2025,ADCB,-121,-39.19572319,-29.99614804,-29.98213886,-31.25033565,2023,United Arab Emirates,initial,3,0,-121,8,29,False,27,False,28,False,28,False,neither,0,False,0
+rolling,2025,BCM,-3,-4.642008814,-8.564833809,-13.47394149,-10.50946082,2023,China,initial,0,0,-3,8,13,False,18,False,21,False,18,False,neither,0,False,0
+rolling,2025,BCQ,-11,-2.622890765,-4.324212002,-7.569503026,-5.024478082,2023,China,initial,0,1,-11,8,8,True,7,True,9,False,9,False,exit,0,False,0
+rolling,2025,BDMN,-20,-49.8434124,-31.34597546,-36.82810638,-32.66351046,2023,Indonesia,initial,1,1,-20,8,31,False,29,False,29,False,29,False,neither,0,False,0
+rolling,2025,BMRI,-1,-12.7354747,-35.81736625,-38.99132114,-37.72086001,2023,Indonesia,initial,1,0,-1,8,24,False,30,False,30,False,30,False,neither,0,False,0
+rolling,2025,BOC,-2,-8.788947531,-13.08132711,-15.41087515,-13.84731114,2023,China,initial,2,1,-2,8,18,False,22,False,22,False,22,False,neither,0,False,0
+rolling,2025,BOM,-24,-57.02292102,-28.12026365,-32.03985098,-23.70121782,2023,Oman,latest,1,5,-24,8,32,False,28,False,26,False,27,False,neither,0,False,0
+rolling,2025,BTJ,0,-4.206735088,-3.799706893,-8.227748008,-3.070050124,2023,China,initial,0,2,0,8,11,False,10,False,4,True,7,True,enter,0,False,0
+rolling,2025,BTPN,10,-36.21914669,-22.74708104,-27.10210004,-24.24022339,2023,Indonesia,initial,2,1,10,8,28,False,26,False,27,False,26,False,neither,10,True,0
+rolling,2025,CBH,-10,-6.30660435,-5.658091364,-9.400692152,-4.91377849,2023,China,initial,0,2,-10,8,15,False,12,False,8,True,14,False,enter,0,False,0
+rolling,2025,CCB,-3,-9.687741207,-15.69930024,-19.9873459,-17.65939227,2023,China,initial,0,0,-3,8,19,False,24,False,24,False,24,False,neither,0,False,0
+rolling,2025,CEB,2,-4.538546356,-5.181261422,-8.118464411,-4.712663494,2023,China,initial,1,2,2,8,12,False,9,False,7,True,11,False,enter,2,True,0
+rolling,2025,CHB,0,4.292144719,-1.589557754,-7.655234659,-4.043494237,2023,Taiwan,initial,1,0,0,8,2,True,8,True,6,True,3,True,both,0,False,0
+rolling,2025,CIT,-1,-6.987616105,-10.25686644,-13.54870443,-9.826509312,2023,China,initial,0,2,-1,8,16,False,20,False,19,False,20,False,neither,0,False,0
+rolling,2025,CMB,-1,-3.180807372,-6.360118196,-10.54044472,-7.284192417,2023,China,initial,0,1,-1,8,10,False,14,False,14,False,15,False,neither,0,False,0
+rolling,2025,HRB,-4,-12.21020313,-11.44355925,-13.63776439,-8.870015727,2023,China,initial,0,3,-4,8,23,False,21,False,17,False,21,False,neither,0,False,0
+rolling,2025,ICBC,-3,-7.562805557,-8.40258766,-12.50261669,-10.44216096,2023,China,initial,0,0,-3,8,17,False,16,False,20,False,17,False,neither,0,False,0
+rolling,2025,ISP,-50,-10.23832516,-40.94929567,-39.33099713,-41.86033618,2023,Italy,earlier_addition,2,0,-50,8,20,False,31,False,31,False,31,False,neither,0,False,0
+rolling,2025,JSB,18,-6.229758334,-3.929530377,-6.33500653,-5.756146686,2023,China,initial,0,0,18,8,14,False,6,True,11,False,8,True,exit,18,True,0
+rolling,2025,JXB,-15,-16.89823706,-5.283841457,-2.992708197,-5.949519553,2023,China,initial,3,1,-15,8,25,False,3,True,12,False,12,False,exit,0,False,0
+rolling,2025,LEU,-10,-1.451016012,-9.555600632,-12.58103501,-9.149492258,2023,Israel,initial,0,2,-10,8,5,True,17,False,18,False,19,False,neither,0,False,0
+rolling,2025,MAY,-51,-43.03996263,-46.08101528,-51.7788476,-45.15014374,2023,Indonesia,initial,0,2,-51,8,30,False,32,False,32,False,32,False,neither,0,False,0
+rolling,2025,NBK,2,-18.27065928,-2.65657232,-5.295265198,-1.369211276,2023,Kuwait,initial,3,3,2,8,26,False,5,True,3,True,5,True,both,2,True,0
+rolling,2025,NLB,40,-11.12848772,-14.91290843,-19.14688121,-15.59714199,2023,Slovenia,earlier_addition,1,1,40,8,22,False,23,False,23,False,23,False,neither,40,True,0
+rolling,2025,OCBC,0,-2.331298353,-4.96100065,-8.908391849,-7.103028306,2023,Singapore,initial,1,0,0,8,6,True,11,False,13,False,10,False,neither,0,False,0
+rolling,2025,QDB,-17,1.212869792,-1.634991619,-4.437234133,-3.615261468,2023,China,initial,0,0,-17,8,4,True,4,True,5,True,4,True,both,0,False,0
+rolling,2025,TBC,50,-27.1117592,-17.19296306,-25.25109709,-19.34467524,2023,United Kingdom,earlier_addition,0,0,50,8,27,False,25,False,25,False,25,False,neither,50,True,0
+rolling,2025,TFC,1,-3.019199423,5.749879026,1.377277028,3.007446717,2023,United States,latest,0,0,1,8,9,False,1,True,1,True,1,True,both,1,True,0
+rolling,2025,TWB,-1,3.728241465,-5.52716653,-13.50896154,-7.917099537,2023,Taiwan,initial,0,0,-1,8,3,True,19,False,16,False,13,False,neither,0,False,0
+rolling,2025,UBT,7,4.792927704,0.6086914911,-2.240029013,-0.5665635979,2023,Taiwan,initial,2,1,7,8,1,True,2,True,2,True,2,True,both,7,True,0
+rolling,2025,UOB,0,-10.35715274,-3.516480065,-10.05921177,-5.647982795,2023,Singapore,initial,0,0,0,8,21,False,13,False,10,False,6,True,neither,0,False,0

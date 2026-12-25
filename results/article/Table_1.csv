@@ -1,0 +1,8 @@
+﻿sample,observations,banks
+TR_main,111,14
+TR_consecutive,97,14
+TR_both,25,11
+TR_outcome,55,11
+TR_paired_outcome,9,4
+INT_panel,157,42
+INT_forecast,106,43

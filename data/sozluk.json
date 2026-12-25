@@ -1,0 +1,1048 @@
+[
+ {
+  "code": "EC1",
+  "dim": "EC",
+  "old_name": "Doğrudan ekonomik değer yaratımı",
+  "name": "Ekonomik değerin üretimi ve dağıtımı",
+  "reference": "GRI 201-1",
+  "relation": "K",
+  "patterns": [
+   "yaratılan ekonomik değer*",
+   "üretilen ekonomik değer*",
+   "dağıtılan ekonomik değer*",
+   "elde tutulan ekonomik değer*",
+   "yaratılan ve dağıtılan ekonomik değer*",
+   "üretilen ve dağıtılan ekonomik değer*"
+  ]
+ },
+ {
+  "code": "EC2",
+  "dim": "EC",
+  "old_name": "İklim değişikliği risk ve fırsat yönetimi",
+  "name": "İklim riski, fırsatı ve senaryo analizi",
+  "reference": "GRI 201-2 · TSRS 2 §§10–13, 22",
+  "relation": "K",
+  "patterns": [
+   "iklim risk*",
+   "iklimle ilgili risk*",
+   "iklim değişikliğinden kaynaklanan risk*",
+   "iklim bağlantılı risk*",
+   "iklimle ilgili fırsat*",
+   "iklim senaryo*",
+   "iklim kaynaklı fiziksel risk*",
+   "iklim değişikliği risk*",
+   "iklimle bağlantılı risk*",
+   "iklimle ilişkili risk*",
+   "iklimle bağlantılı fırsat*"
+  ]
+ },
+ {
+  "code": "EC3",
+  "dim": "EC",
+  "old_name": "Stratejik kararların ekonomik etkisi",
+  "name": "Dolaylı ekonomik etkiler",
+  "reference": "GRI 203-2",
+  "relation": "Y",
+  "patterns": [
+   "dolaylı ekonomik etki*",
+   "ekonomik kalkınmaya katkı*",
+   "ekonomik büyümeye katkı*"
+  ]
+ },
+ {
+  "code": "EC4",
+  "dim": "EC",
+  "old_name": "Devlet destekleri ve etkileri",
+  "name": "Bankanın yararlandığı kamu desteği",
+  "reference": "GRI 201-4",
+  "relation": "K",
+  "patterns": [
+   "devletten alınan mali yardım*"
+  ]
+ },
+ {
+  "code": "EC5",
+  "dim": "EC",
+  "old_name": "Yerel topluluklar için ekonomik katkı",
+  "name": "Yerel tedarik ve bölge ekonomisi",
+  "reference": "GRI 204-1 · 203-2",
+  "relation": "K",
+  "patterns": [
+   "yerel ekonomiye katkı*",
+   "yerel tedarikçi*",
+   "yerel satın alma*",
+   "bölgesel kalkınmaya katkı*"
+  ]
+ },
+ {
+  "code": "EC6",
+  "dim": "EC",
+  "old_name": "Yerel ekonomik katkı ve istihdam",
+  "name": "Yerel istihdam",
+  "reference": "GRI 202-2 · 203-2",
+  "relation": "Y",
+  "patterns": [
+   "yerel istihdam*",
+   "bölgesel istihdam*"
+  ]
+ },
+ {
+  "code": "EC7",
+  "dim": "EC",
+  "old_name": "İleri düzey yatırımın ekonomik etkileri",
+  "name": "Teknoloji, Ar-Ge ve yenilik yatırımları",
+  "reference": "GRI 203-2 ile sınırlı bağ",
+  "relation": "A",
+  "patterns": [
+   "yüksek teknoloji yatırım*",
+   "ar ge yatırım*",
+   "inovasyon yatırım*"
+  ]
+ },
+ {
+  "code": "EC8",
+  "dim": "EC",
+  "old_name": "Yerel topluluklara yatırım ve hizmet",
+  "name": "Toplumsal yatırım ve kamusal altyapı",
+  "reference": "GRI 203-1 · 413-1",
+  "relation": "Y",
+  "patterns": [
+   "toplumsal yatırım*",
+   "köy okul*",
+   "okul yapım*"
+  ]
+ },
+ {
+  "code": "EC9",
+  "dim": "EC",
+  "old_name": "Ürün ve hizmetlerin erişilebilirliği",
+  "name": "Finansal erişim ve kapsayıcılık",
+  "reference": "Dünya Bankası · Finansal kapsayıcılık",
+  "relation": "A",
+  "patterns": [
+   "finansal kapsayıcılık*",
+   "finansal kapsayıcılığ*",
+   "finansal erişim*",
+   "engelsiz bankacılık*",
+   "erişilebilir bankacılık*",
+   "finansal hizmetlere erişim*",
+   "engelsiz atm*",
+   "finansmana erişim*"
+  ]
+ },
+ {
+  "code": "EC10",
+  "dim": "EC",
+  "old_name": "Dijitalleşme ve finansal teknolojiler",
+  "name": "Dijital bankacılık ve finans teknolojileri",
+  "reference": "Yardımcı banka özelliği",
+  "relation": "A",
+  "patterns": [
+   "dijital bankacılık*",
+   "dijital bankacılığ*",
+   "mobil bankacılık*",
+   "finansal teknoloji*",
+   "fintek*",
+   "fintech*",
+   "açık bankacılık*",
+   "mobil bankacılığ*",
+   "açık bankacılığ*"
+  ]
+ },
+ {
+  "code": "EC11",
+  "dim": "EC",
+  "old_name": "Sürdürülebilir finans stratejileri",
+  "name": "Sürdürülebilir finans çerçevesi, fonlama ve risk süreci",
+  "reference": "TSRS 2 Cilt 16 · FN-CB-410a.2",
+  "relation": "Y",
+  "patterns": [
+   "sürdürülebilir finans*",
+   "sürdürülebilirlik bağlantılı kredi*",
+   "sürdürülebilir tahvil*",
+   "yeşil tahvil*",
+   "çevresel ve sosyal risk değerlendirme*",
+   "çevresel ve sosyal risk yönetim*",
+   "sürdürülebilirlik bağlantılı sendikasyon*",
+   "yeşil finansman çerçeve*",
+   "yeşil kira sertifika*",
+   "sürdürülebilir kira sertifika*",
+   "sürdürülebilirlik tahvil*",
+   "çevresel ve sosyal risk analiz*",
+   "çevresel ve sosyal risklerin değerlendiril*",
+   "çevresel ve sosyal etki değerlendirme*"
+  ]
+ },
+ {
+  "code": "EC12",
+  "dim": "EC",
+  "old_name": "Ekonomik şeffaflık",
+  "name": "Vergi yaklaşımı ve vergi katkısı",
+  "reference": "GRI 207-1/4",
+  "relation": "Y",
+  "patterns": [
+   "vergi strateji*",
+   "toplam vergi katkı*"
+  ]
+ },
+ {
+  "code": "EN1",
+  "dim": "EN",
+  "old_name": "Malzeme kullanımı",
+  "name": "Malzeme tüketimi",
+  "reference": "GRI 301-1",
+  "relation": "K",
+  "patterns": [
+   "kağıt tüketim*",
+   "kağıt kullanım*",
+   "plastik tüketim*",
+   "malzeme tüketim*",
+   "kağıt sarfiyat*"
+  ]
+ },
+ {
+  "code": "EN2",
+  "dim": "EN",
+  "old_name": "Yenilenebilir materyallerin kullanımı",
+  "name": "Yenilenebilir ve geri dönüştürülmüş girdiler",
+  "reference": "GRI 301-1/2",
+  "relation": "K",
+  "patterns": [
+   "geri dönüştürülmüş kağıt*",
+   "geri dönüştürülmüş plastik*",
+   "geri dönüştürülmüş malzeme*"
+  ]
+ },
+ {
+  "code": "EN3",
+  "dim": "EN",
+  "old_name": "Enerji tüketimi",
+  "name": "Enerji ve yakıt tüketimi",
+  "reference": "GRI 302-1/2",
+  "relation": "K",
+  "patterns": [
+   "elektrik tüketim*",
+   "enerji tüketim*",
+   "doğal gaz tüketim*",
+   "doğalgaz tüketim*",
+   "yakıt tüketim*",
+   "tüketilen elektrik*",
+   "toplam enerji kullanımı*"
+  ]
+ },
+ {
+  "code": "EN4",
+  "dim": "EN",
+  "old_name": "Yenilenebilir enerji",
+  "name": "Yenilenebilir elektrik tedariki ve sertifikaları",
+  "reference": "GRI 302-1 ile ilişkili",
+  "relation": "Y",
+  "patterns": [
+   "yenilenebilir elektrik*",
+   "yenilenebilir enerji sertifika*",
+   "i rec",
+   "yeşil elektrik*",
+   "elektrik ihtiyacını yenilenebilir*",
+   "yenilenebilir enerji tüketim*",
+   "yek g",
+   "yenilenebilir enerji kaynak garanti*",
+   "yenilenebilir enerji tedarik*",
+   "yenilenebilir kaynaklardan sağlanan elektrik*"
+  ]
+ },
+ {
+  "code": "EN5",
+  "dim": "EN",
+  "old_name": "Enerji verimliliği",
+  "name": "Enerji yönetimi, yoğunluğu ve verimliliği",
+  "reference": "GRI 302-3/4 · ISO 50001",
+  "relation": "Y",
+  "patterns": [
+   "enerji verimliliğ*",
+   "enerji tasarruf*",
+   "enerji yoğunluğ*",
+   "iso 50001",
+   "enerji yönetim sistem*",
+   "led aydınlatma*",
+   "enerji verimlilik*"
+  ]
+ },
+ {
+  "code": "EN6",
+  "dim": "EN",
+  "old_name": "Çevresel etki azaltımı",
+  "name": "Çevre yönetimi ve etki azaltımı",
+  "reference": "GRI 3-3 · çevre yönetimi · ISO 14001",
+  "relation": "Y",
+  "patterns": [
+   "çevresel etkilerin azaltıl*",
+   "çevresel ayak izi*",
+   "çevre yönetim sistem*",
+   "iso 14001",
+   "çevresel etkilerimizi azalt*"
+  ]
+ },
+ {
+  "code": "EN7",
+  "dim": "EN",
+  "old_name": "Su kullanımı ve yönetimi",
+  "name": "Su yönetimi, çekimi ve tüketimi",
+  "reference": "GRI 303-3/5",
+  "relation": "K",
+  "patterns": [
+   "su tüketim*",
+   "su çekim*",
+   "çekilen su*",
+   "su kullanım*",
+   "su yönetim*",
+   "su ayak izi*"
+  ]
+ },
+ {
+  "code": "EN8",
+  "dim": "EN",
+  "old_name": "Su kaynaklarının korunması",
+  "name": "Su koruma ve geri kazanım",
+  "reference": "GRI 303-1/2",
+  "relation": "Y",
+  "patterns": [
+   "su tasarruf*",
+   "suyun geri kazanım*",
+   "yağmur suyu hasad*",
+   "su kaynaklarının korun*",
+   "su verimliliğ*",
+   "gri su*",
+   "yağmur suyu toplama*",
+   "suyun yeniden kullanım*"
+  ]
+ },
+ {
+  "code": "EN9",
+  "dim": "EN",
+  "old_name": "Su ve ekosistem etkileri",
+  "name": "Su stresi, deşarj ve sucul etkiler",
+  "reference": "GRI 303-2/4",
+  "relation": "Y",
+  "patterns": [
+   "su stresi*",
+   "atık su deşarj*",
+   "atıksu deşarj*",
+   "su kirliliğ*",
+   "sucul ekosistem*",
+   "havza risk*",
+   "su risk*"
+  ]
+ },
+ {
+  "code": "EN10",
+  "dim": "EN",
+  "old_name": "Atık yönetimi",
+  "name": "Atık akışları ve yönetimi",
+  "reference": "GRI 306-2/5",
+  "relation": "K",
+  "patterns": [
+   "atık yönetim*",
+   "sıfır atık*",
+   "tehlikeli atık*",
+   "elektronik atık*",
+   "atık miktar*",
+   "geri dönüşüme gönder*",
+   "geri dönüştürülen atık*",
+   "atık bertaraf*"
+  ]
+ },
+ {
+  "code": "EN11",
+  "dim": "EN",
+  "old_name": "Doğal yaşam",
+  "name": "Türler ve doğal yaşam",
+  "reference": "GRI 304-4",
+  "relation": "Y",
+  "patterns": [
+   "yaban hayat*",
+   "nesli tehlike*",
+   "endemik tür*",
+   "nesli tükenme*"
+  ]
+ },
+ {
+  "code": "EN12",
+  "dim": "EN",
+  "old_name": "Biyoçeşitliliğin korunması",
+  "name": "Biyoçeşitlilik koruma ve restorasyon",
+  "reference": "GRI 304-3",
+  "relation": "Y",
+  "patterns": [
+   "biyolojik çeşitliliğin korun*",
+   "biyoçeşitliliğin korun*",
+   "biyoçeşitliliği koru*",
+   "habitat restorasyon*",
+   "ekosistem restorasyon*",
+   "biyolojik çeşitliliği koru*",
+   "biyoçeşitlilik koruma*"
+  ]
+ },
+ {
+  "code": "EN13",
+  "dim": "EN",
+  "old_name": "Habitat ve ekosistem etkileri",
+  "name": "Hassas alanlar ve habitat etkileri",
+  "reference": "GRI 304-1/2",
+  "relation": "K",
+  "patterns": [
+   "kritik habitat*",
+   "hassas ekosistem*",
+   "habitat kayb*",
+   "ekosistem üzerindeki etki*",
+   "korunan alan*",
+   "doğal yaşam alan*",
+   "ekosistem hizmetleri*"
+  ]
+ },
+ {
+  "code": "EN14",
+  "dim": "EN",
+  "old_name": "Biyoçeşitlilik riskleri",
+  "name": "Doğaya bağımlılık ve biyoçeşitlilik riski",
+  "reference": "GRI 304-2 · GRI 101 konu köprüsü",
+  "relation": "Y",
+  "patterns": [
+   "biyoçeşitlilik risk*",
+   "doğa ile ilgili risk*",
+   "doğaya bağımlılık*",
+   "doğayla bağlantılı risk*",
+   "doğa kaynaklı risk*",
+   "doğa ile bağlantılı risk*"
+  ]
+ },
+ {
+  "code": "EN15",
+  "dim": "EN",
+  "old_name": "Karbon ayak izi yönetimi",
+  "name": "Emisyonlar ve karbon yönetimi",
+  "reference": "GRI 305 · TSRS 2 §29 ve B62 · PCAF A",
+  "relation": "K",
+  "patterns": [
+   "karbon ayak iz*",
+   "sera gazı emisyon*",
+   "finanse edilen emisyon*",
+   "kapsam 1 emisyon*",
+   "kapsam 2 emisyon*",
+   "kapsam 3 emisyon*",
+   "net sıfır emisyon*",
+   "karbon nötr*",
+   "finanse edilmiş emisyon*",
+   "portföy emisyon*",
+   "sera gazı salım*",
+   "karbon emisyon*",
+   "karbon salım*",
+   "kapsam 1 ve kapsam 2"
+  ]
+ },
+ {
+  "code": "EN16",
+  "dim": "EN",
+  "old_name": "Döngüsel ekonomi",
+  "name": "Döngüsellik ve kaynakların yeniden kullanımı",
+  "reference": "GRI 301 · 306",
+  "relation": "Y",
+  "patterns": [
+   "döngüsel ekonomi*",
+   "döngüsel iş model*",
+   "yeniden kullanım*",
+   "endüstriyel simbiyoz*",
+   "döngüsellik*"
+  ]
+ },
+ {
+  "code": "EN17",
+  "dim": "EN",
+  "old_name": "Yeşil finans ve krediler",
+  "name": "Çevresel amaçlı müşteri kredisi ve proje finansmanı",
+  "reference": "Green Loan Principles 2025 · BDDK YVO ile ilişkili",
+  "relation": "A",
+  "patterns": [
+   "yeşil kredi*",
+   "yeşil konut kredi*",
+   "yeşil taşıt kredi*",
+   "yeşil finansman ürün*",
+   "enerji verimliliği kredi*",
+   "yenilenebilir enerji kredi*",
+   "yeşil mortgage*",
+   "yeşil konut finansman*",
+   "yeşil yatırım kredi*",
+   "yeşil büyüme kredi*",
+   "güneş enerjisi kredi*",
+   "çatı ges kredi*",
+   "çatı ges yatırım kredi*",
+   "elektrikli araç kredi*",
+   "temiz ulaşım kredi*",
+   "yeşil bina kredi*",
+   "yeşil ticari kredi*",
+   "green loan*"
+  ]
+ },
+ {
+  "code": "SO1",
+  "dim": "S",
+  "old_name": "Bölge sakinlerine katkı",
+  "name": "Yerel topluluk ve afet desteği",
+  "reference": "GRI 413-1",
+  "relation": "Y",
+  "patterns": [
+   "yerel topluluk*",
+   "bölge halkı*",
+   "yöre halkı*",
+   "afetzede*",
+   "depremzede*",
+   "sosyal yardım*"
+  ]
+ },
+ {
+  "code": "SO2",
+  "dim": "S",
+  "old_name": "Yolsuzlukla mücadele",
+  "name": "Rüşvet ve yolsuzlukla mücadele",
+  "reference": "GRI 205-1/3",
+  "relation": "K",
+  "patterns": [
+   "yolsuzlukla mücadele*",
+   "rüşvetle mücadele*",
+   "rüşvet ve yolsuzluk*",
+   "yolsuzluk ve rüşvet*",
+   "yolsuzluk karşıtı*"
+  ]
+ },
+ {
+  "code": "SO3",
+  "dim": "S",
+  "old_name": "İşçi hakları ve sendikalar",
+  "name": "Örgütlenme ve toplu pazarlık",
+  "reference": "GRI 407-1 · 2-30 · ILO",
+  "relation": "K",
+  "patterns": [
+   "sendikal hak*",
+   "sendika üye*",
+   "toplu iş sözleşme*",
+   "örgütlenme özgürlüğ*",
+   "sendikalaşma*"
+  ]
+ },
+ {
+  "code": "SO4",
+  "dim": "S",
+  "old_name": "Çalışan eğitimi ve gelişimi",
+  "name": "Çalışan eğitimi ve eğitim girdileri",
+  "reference": "GRI 404-1/2",
+  "relation": "K",
+  "patterns": [
+   "çalışan başına eğitim*",
+   "kişi başı eğitim*",
+   "çalışan eğitim*",
+   "çalışanlara yönelik eğitim*",
+   "çalışanlarımıza yönelik eğitim*",
+   "hizmet içi eğitim*",
+   "kişi başına düşen eğitim*",
+   "çalışan başına düşen eğitim*",
+   "çalışan başına ortalama eğitim*",
+   "kişi başına eğitim*",
+   "çalışanların eğitim*"
+  ]
+ },
+ {
+  "code": "SO5",
+  "dim": "S",
+  "old_name": "Toplum farkındalığı",
+  "name": "Toplum ve finansal okuryazarlık",
+  "reference": "GRI 413-1 ile ilişkili",
+  "relation": "A",
+  "patterns": [
+   "finansal okuryazarlık*",
+   "finansal okuryazarlığ*",
+   "toplumsal farkındalık*",
+   "çevre bilinci*",
+   "iklim okuryazarlığ*",
+   "finansal bilinç*",
+   "finansal bilinc*"
+  ]
+ },
+ {
+  "code": "SO6",
+  "dim": "S",
+  "old_name": "Çalışan sağlığı ve güvenliği",
+  "name": "İş sağlığı ve güvenliği yönetimi",
+  "reference": "GRI 403-1/2 · ILO",
+  "relation": "K",
+  "patterns": [
+   "iş sağlığı ve güvenliğ*",
+   "iş sağlığı güvenliğ*",
+   "çalışan sağlığı*",
+   "iso 45001"
+  ]
+ },
+ {
+  "code": "SO7",
+  "dim": "S",
+  "old_name": "Ticari etik ve sorumluluk",
+  "name": "Müşteri hakları ve piyasa davranışı",
+  "reference": "GRI 206 · 417 · UNEP FI PRB",
+  "relation": "Y",
+  "patterns": [
+   "sorumlu pazarlama*",
+   "adil rekabet*",
+   "müşteri hakları*",
+   "tüketicinin korunma*",
+   "rekabete aykırı*",
+   "müşterinin korunma*"
+  ]
+ },
+ {
+  "code": "SO10",
+  "dim": "S",
+  "old_name": "Çalışma şartlarının iyileştirilmesi",
+  "name": "Çalışma düzeni ve iş yaşam dengesi",
+  "reference": "GRI 401 ile tematik bağ",
+  "relation": "A",
+  "patterns": [
+   "esnek çalışma*",
+   "hibrit çalışma*",
+   "uzaktan çalışma*",
+   "iş yaşam denge*",
+   "iş ve özel yaşam denge*",
+   "çalışma koşullarının iyileştir*",
+   "iş özel yaşam denge*"
+  ]
+ },
+ {
+  "code": "SO12",
+  "dim": "S",
+  "old_name": "Tedarik zinciri sürdürülebilirliği",
+  "name": "Tedarikçinin çevresel ve sosyal değerlendirmesi",
+  "reference": "GRI 308 · 414",
+  "relation": "K",
+  "patterns": [
+   "sürdürülebilir tedarik*",
+   "tedarikçi davranış*",
+   "tedarikçi etik*",
+   "tedarikçi sürdürülebilirlik*",
+   "tedarikçilerin çevresel*",
+   "tedarik zincirinde sürdürülebilirlik*"
+  ]
+ },
+ {
+  "code": "SO13",
+  "dim": "S",
+  "old_name": "Çalışan memnuniyeti",
+  "name": "Çalışan memnuniyeti, bağlılığı ve deneyimi",
+  "reference": "GRI 3-3 ile tematik bağ",
+  "relation": "A",
+  "patterns": [
+   "çalışan memnuniyet*",
+   "çalışan bağlılığ*",
+   "çalışan deneyim*",
+   "personel memnuniyet*",
+   "çalışanların memnuniyet*",
+   "çalışanların bağlılığ*",
+   "çalışan bağlılık*"
+  ]
+ },
+ {
+  "code": "HR1",
+  "dim": "S",
+  "old_name": "İnsan hakları ve eşitlik politikaları",
+  "name": "İnsan hakları politikası ve ayrımcılık",
+  "reference": "GRI 2-23 · 406 · ILO",
+  "relation": "K",
+  "patterns": [
+   "insan hakları politika*",
+   "insan haklarına saygı*",
+   "insan hakları evrensel*",
+   "ayrımcılıkla mücadele*",
+   "insan hakları ihlal*",
+   "insan hakları taahhü*",
+   "insan hakları durum tespit*"
+  ]
+ },
+ {
+  "code": "HR2",
+  "dim": "S",
+  "old_name": "Çocuk işçiliği ve zorla çalıştırma",
+  "name": "Çocuk işçiliği ve zorla çalıştırma",
+  "reference": "GRI 408 · 409 · ILO",
+  "relation": "K",
+  "patterns": [
+   "çocuk işçi*",
+   "zorla çalıştır*",
+   "zorunlu çalıştır*",
+   "zorla çalışma*",
+   "modern kölelik*"
+  ]
+ },
+ {
+  "code": "HR3",
+  "dim": "S",
+  "old_name": "İhlal şikâyet mekanizması",
+  "name": "Etik bildirim ve hak ihlali kanalları",
+  "reference": "GRI 2-25/26",
+  "relation": "K",
+  "patterns": [
+   "etik hatt*",
+   "etik bildirim*",
+   "ihbar hatt*",
+   "ihlal bildirim*",
+   "çalışan şikayet*",
+   "şikayet mekanizma*",
+   "etik ihbar*"
+  ]
+ },
+ {
+  "code": "HR4",
+  "dim": "S",
+  "old_name": "Kadın erkek eşitliği",
+  "name": "İş gücünde cinsiyet eşitliği ve ücret",
+  "reference": "GRI 405-1/2",
+  "relation": "K",
+  "patterns": [
+   "kadın çalışan oran*",
+   "kadın yönetici oran*",
+   "kadın erkek eşitliğ*",
+   "eşit işe eşit ücret*",
+   "cinsiyete dayalı ücret*",
+   "kadın çalışan sayısı*",
+   "cinsiyetler arası ücret*",
+   "kadın yönetici sayısı*"
+  ]
+ },
+ {
+  "code": "HR5",
+  "dim": "S",
+  "old_name": "Sosyal haklar ve faydalar",
+  "name": "Çalışanların sosyal koruma hakları",
+  "reference": "GRI 401-2 ile ilişkili",
+  "relation": "Y",
+  "patterns": [
+   "çalışanların sosyal hak*",
+   "emeklilik hakk*",
+   "sosyal güvence*"
+  ]
+ },
+ {
+  "code": "LA1",
+  "dim": "S",
+  "old_name": "İstihdam ve işten çıkarmalar",
+  "name": "İşe alım ve çalışan devri",
+  "reference": "GRI 401-1",
+  "relation": "K",
+  "patterns": [
+   "çalışan devir*",
+   "personel devir*",
+   "işe alınan çalışan*",
+   "işten ayrılan çalışan*",
+   "işe alım*",
+   "işten çıkarma*",
+   "iş gücü devir*",
+   "işgücü devir*"
+  ]
+ },
+ {
+  "code": "LA2",
+  "dim": "S",
+  "old_name": "Çalışan faydaları",
+  "name": "İşveren yan hakları",
+  "reference": "GRI 401-2",
+  "relation": "K",
+  "patterns": [
+   "yan haklar*",
+   "çalışanlara özel sağlık*",
+   "işveren katkılı bireysel emeklilik*",
+   "yan hak paket*",
+   "esnek yan hak*"
+  ]
+ },
+ {
+  "code": "LA3",
+  "dim": "S",
+  "old_name": "İzin politikaları",
+  "name": "Ebeveyn ve diğer çalışan izinleri",
+  "reference": "GRI 401-3",
+  "relation": "Y",
+  "patterns": [
+   "doğum izn*",
+   "babalık izn*",
+   "ebeveyn izn*",
+   "süt izn*",
+   "yıllık ücretli izin*",
+   "analık izn*",
+   "doğum izin*",
+   "ebeveyn izin*"
+  ]
+ },
+ {
+  "code": "LA4",
+  "dim": "S",
+  "old_name": "Sağlık ve güvenlik uygulamaları",
+  "name": "İş güvenliği uygulamaları ve olaylar",
+  "reference": "GRI 403-5/9/10 · ILO",
+  "relation": "K",
+  "patterns": [
+   "iş kazası*",
+   "iş kazaları*",
+   "meslek hastalığ*",
+   "kayıp gün sayısı*",
+   "iş güvenliği eğitim*",
+   "acil durum tatbikat*",
+   "iş sağlığı ve güvenliği eğitim*"
+  ]
+ },
+ {
+  "code": "LA5",
+  "dim": "S",
+  "old_name": "Güvenlik politikaları",
+  "name": "Güvenlik personelinin insan hakları eğitimi",
+  "reference": "GRI 410-1",
+  "relation": "K",
+  "patterns": [
+   "özel güvenlik görevli*"
+  ]
+ },
+ {
+  "code": "LA6",
+  "dim": "S",
+  "old_name": "Eğitim etkinliği",
+  "name": "Eğitimin değerlendirilmesi",
+  "reference": "GRI 404 ile tematik bağ",
+  "relation": "A",
+  "patterns": [
+   "eğitim etkinliğinin",
+   "eğitimlerin etkinliğ*",
+   "eğitim memnuniyet*",
+   "eğitim değerlendirme*",
+   "eğitimlerin etkililiğ*"
+  ]
+ },
+ {
+  "code": "LA7",
+  "dim": "S",
+  "old_name": "Kariyer gelişimi",
+  "name": "Kariyer ve yetenek gelişimi",
+  "reference": "GRI 404-2/3",
+  "relation": "Y",
+  "patterns": [
+   "kariyer gelişim*",
+   "kariyer planlama*",
+   "yetenek yönetim*",
+   "kişisel gelişim plan*",
+   "iç terfi*",
+   "mentorluk program*",
+   "mentörlük program*"
+  ]
+ },
+ {
+  "code": "LA8",
+  "dim": "S",
+  "old_name": "Eşitlik ve çeşitlilik",
+  "name": "İş gücünde çeşitlilik ve kapsayıcılık",
+  "reference": "GRI 405 · 406",
+  "relation": "K",
+  "patterns": [
+   "çeşitlilik ve kapsayıcılık*",
+   "çeşitlilik eşitlik ve kapsayıcılık*",
+   "fırsat eşitliğ*",
+   "engelli çalışan*",
+   "çeşitlilik ve kapsayıcılığ*",
+   "kapsayıcılık ve çeşitlilik*",
+   "eşit fırsat*"
+  ]
+ },
+ {
+  "code": "LA9",
+  "dim": "S",
+  "old_name": "Toplumsal eşitlik",
+  "name": "Dış paydaşlara eşitlik ve girişimcilik desteği",
+  "reference": "GRI 413-1 ile ilişkili",
+  "relation": "A",
+  "patterns": [
+   "kadın girişimci*",
+   "kız çocuklarının eğitim*",
+   "kadın kooperatif*",
+   "dezavantajlı grup*",
+   "kadınların iş hayatına katılım*",
+   "kadınların güçlenme*",
+   "kadının güçlenme*"
+  ]
+ },
+ {
+  "code": "YG1",
+  "dim": "YG",
+  "old_name": "Yönetim Yapısı",
+  "name": "Yönetim kurulu yapısı ve bağımsızlık",
+  "reference": "GRI 2-9/11",
+  "relation": "K",
+  "patterns": [
+   "yönetim kurulunun yapı*",
+   "yönetim kurulu yapı*",
+   "bağımsız yönetim kurulu üye*",
+   "kurumsal yönetim komite*",
+   "yönetim kurulu komite*",
+   "yönetim kurulu üye sayısı*"
+  ]
+ },
+ {
+  "code": "YG2",
+  "dim": "YG",
+  "old_name": "Risk Yönetimi",
+  "name": "Kurumsal risk yönetimi",
+  "reference": "GRI 2-12 · TSRS 1 §§43–44",
+  "relation": "Y",
+  "patterns": [
+   "risk iştah*",
+   "risk yönetimi komite*",
+   "risk yönetimi politika*",
+   "risk yönetim sistem*",
+   "risk yönetim çerçeve*",
+   "risk yönetimi başkanlığ*",
+   "risk yönetimi çerçeve*"
+  ]
+ },
+ {
+  "code": "YG3",
+  "dim": "YG",
+  "old_name": "Şeffaflık ve Raporlama",
+  "name": "Raporlama ve güvence",
+  "reference": "GRI 2-3/5 · TSRS 1",
+  "relation": "K",
+  "patterns": [
+   "dış güvence*",
+   "sınırlı güvence*",
+   "raporlama ilkeleri*",
+   "raporlama çerçeve*",
+   "bilgilendirme politika*",
+   "kamuyu aydınlatma politika*",
+   "bağımsız güvence*",
+   "makul güvence*"
+  ]
+ },
+ {
+  "code": "YG4",
+  "dim": "YG",
+  "old_name": "Etik ve Uyum",
+  "name": "Kurumsal etik ve finansal suç uyumu",
+  "reference": "GRI 2-15/23",
+  "relation": "Y",
+  "patterns": [
+   "etik kurallar*",
+   "etik ilkeler*",
+   "çıkar çatışma*",
+   "suç gelirlerinin aklanma*",
+   "kara para aklama*",
+   "etik komite*"
+  ]
+ },
+ {
+  "code": "YG5",
+  "dim": "YG",
+  "old_name": "Ücretlendirme ve Teşvik",
+  "name": "Çalışan ve yönetici ücretlendirmesi",
+  "reference": "GRI 2-19/21",
+  "relation": "K",
+  "patterns": [
+   "ücretlendirme politika*",
+   "ücretlendirme komite*",
+   "ücretlendirme esas*",
+   "performansa dayalı ücret*",
+   "değişken ücretlendirme*",
+   "performans prim*",
+   "ücret politikası*"
+  ]
+ },
+ {
+  "code": "YG6",
+  "dim": "YG",
+  "old_name": "Sürdürülebilirlik Entegrasyonu",
+  "name": "Sürdürülebilirlik yönetişimi ve stratejisi",
+  "reference": "GRI 2-12/14 · TSRS 1 §§26–27 · UNEP FI PRB",
+  "relation": "K",
+  "patterns": [
+   "sürdürülebilirlik komite*",
+   "sürdürülebilirlik yönetim*",
+   "sürdürülebilirlik stratejisi*",
+   "sürdürülebilirlik yönetişim*",
+   "sürdürülebilirlik stratejiler*",
+   "sorumlu bankacılık komite*"
+  ]
+ },
+ {
+  "code": "YG7",
+  "dim": "YG",
+  "old_name": "Paydaş Yönetimi",
+  "name": "Paydaş katılımı ve önemlilik",
+  "reference": "GRI 2-29 · 3-1",
+  "relation": "K",
+  "patterns": [
+   "paydaş katılım*",
+   "paydaş analiz*",
+   "paydaş görüş*",
+   "paydaş diyaloğ*",
+   "paydaş iletişim*",
+   "önceliklendirme analiz*",
+   "çifte önemlilik*",
+   "paydaşlarla iletişim*",
+   "çift önemlilik*",
+   "önemlilik analiz*",
+   "çift önceliklendirme*"
+  ]
+ },
+ {
+  "code": "YG8",
+  "dim": "YG",
+  "old_name": "İç Kontrol ve Denetim",
+  "name": "İç kontrol, teftiş ve denetim",
+  "reference": "GRI 2-12/16 ile tematik bağ",
+  "relation": "A",
+  "patterns": [
+   "iç kontrol sistem*",
+   "iç denetim*",
+   "teftiş kurul*",
+   "denetim komite*",
+   "iç kontrol başkanlığ*",
+   "iç kontrol ve denetim*"
+  ]
+ },
+ {
+  "code": "YG9",
+  "dim": "YG",
+  "old_name": "Regülasyon ve Hukuki Uyum",
+  "name": "Mevzuata uyum ve yaptırımlar",
+  "reference": "GRI 2-27",
+  "relation": "Y",
+  "patterns": [
+   "mevzuata uyum*",
+   "yasal uyum*",
+   "düzenlemelere uyum*",
+   "mevzuata aykırılık*",
+   "idari para ceza*",
+   "uyum birim*",
+   "yasal düzenlemelere uyum*"
+  ]
+ },
+ {
+  "code": "YG10",
+  "dim": "YG",
+  "old_name": "Veri ve Bilgi Yönetimi",
+  "name": "Bilgi güvenliği ve veri gizliliği",
+  "reference": "GRI 418-1 ile ilişkili",
+  "relation": "Y",
+  "patterns": [
+   "bilgi güvenliğ*",
+   "kişisel verilerin korunma*",
+   "veri gizliliğ*",
+   "siber güvenlik*",
+   "siber güvenliğ*",
+   "veri yönetişim*",
+   "müşteri sırr*",
+   "bilgi güvenlik*",
+   "kişisel veri güvenliğ*",
+   "veri ihlal*"
+  ]
+ }
+]

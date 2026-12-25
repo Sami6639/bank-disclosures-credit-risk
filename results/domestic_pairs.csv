@@ -1,0 +1,26 @@
+bank,year,G,U,M,shared,E,fixed
+Akbank,2019,2,3,2,0,3,True
+Akbank,2020,30,7,23,7,0,False
+Akbank,2025,1,2,0,1,1,True
+Albaraka Türk,2025,9,8,1,8,0,True
+Emlak Katılım,2023,1,3,1,0,3,True
+Emlak Katılım,2024,9,4,7,2,2,False
+Emlak Katılım,2025,5,2,4,1,1,False
+Halkbank,2025,1,1,0,1,0,True
+Kuveyt Türk,2024,20,7,13,7,0,False
+Kuveyt Türk,2025,4,4,0,4,0,True
+Türk Eximbank,2022,5,3,5,0,3,True
+Türk Eximbank,2023,10,13,4,6,7,True
+Türk Eximbank,2024,3,6,3,0,6,False
+Türk Eximbank,2025,14,1,14,0,1,False
+Türkiye Kalkınma ve Yatırım Bankası,2020,4,4,3,1,3,False
+Türkiye Kalkınma ve Yatırım Bankası,2021,2,5,1,1,4,True
+Türkiye Kalkınma ve Yatırım Bankası,2022,4,3,3,1,2,True
+Türkiye Kalkınma ve Yatırım Bankası,2023,2,7,2,0,7,True
+Türkiye Kalkınma ve Yatırım Bankası,2024,4,4,3,1,3,True
+Türkiye Kalkınma ve Yatırım Bankası,2025,6,7,5,1,6,True
+VakıfBank,2025,8,8,0,8,0,True
+Yapı Kredi,2019,7,6,7,0,6,False
+Yapı Kredi,2025,3,3,0,3,0,True
+Ziraat Bankası,2025,4,6,0,4,2,True
+İş Bankası,2025,3,3,0,3,0,True
