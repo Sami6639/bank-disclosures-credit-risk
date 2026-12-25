@@ -34,7 +34,7 @@ def effects(z,ref):
     ans=[]
     for row in ref.itertuples():
         h=z[z.panel]
-        if row.model=='V11_LSEG': h=h[h.bank_id.notna()]
+        if row.model=='lseg_only': h=h[h.bank_id.notna()]
         if row.model=='outside': h=h[h.market.ne('China')]
         if row.model=='strict': h=h[h.panel_dated]
         def fit(g):

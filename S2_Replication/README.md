@@ -2,7 +2,7 @@
 
 **Supplementary File S2 · Replication data and analysis code**
 
-Analytical release based on archive V11 of 25 December 2026. This package contains the matching rules, document counts, public source records, stored model outputs and code for the article and Supplementary File S1. The source records cover public bank reports and statistics from the Banks Association of Türkiye. The archive excludes licensed LSEG balance sheet data, provider identifiers, original bank reports and full report texts.
+This repository provides the topic dictionaries, document counts, source records, model estimates and code for the article and Supplementary File S1. The study draws on public bank reports, statistics from the Banks Association of Türkiye and licensed LSEG data. The public files exclude licensed balance sheet values, provider identifiers, bank reports and full report texts.
 
 ## What the scripts reproduce
 

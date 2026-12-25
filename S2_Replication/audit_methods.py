@@ -1,4 +1,4 @@
-"""Post-design checks for archive V11. No network calls or vendor data export.
+"""Checks for training dates and passage thresholds. No network calls or vendor data export.
 Usage: python audit_methods.py /path/to/S2_Replication /path/to/licensed.zip --output output
 """
 import argparse

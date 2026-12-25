@@ -142,7 +142,7 @@ def validate(root,licensed,checks):
     key=['target','bank']
     if licensed:
         p=z[z.panel]
-        groups={'V11':p,'V11_LSEG':p[p.bank_id.notna()],'strict':p[p.panel_dated],
+        groups={'full_panel':p,'lseg_only':p[p.bank_id.notna()],'strict':p[p.panel_dated],
             'outside':p[p.market!='China'],'no_loans':p}
         for a in effects.itertuples():
             h=groups[a.model];assert a.n==len(h) and a.banks==h.bank.nunique()

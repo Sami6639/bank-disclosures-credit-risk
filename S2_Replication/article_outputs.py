@@ -16,7 +16,7 @@ def export(root, x, checks):
         return n.astype(str)+' / '+d.astype(str)
     a=pd.DataFrame([ratio(v.loc['different'],v.loc['pairs']),ratio(v.loc['equal_different'],v.loc['equal']),ratio(v.loc['equal_different'],v.loc['equal']-v.loc['both_empty'])],index=['different lists','at equal counts','at equal positive counts'])
     dump(pd.concat([a,v.loc['main removed common gained combined union'.split()]]),'Table_2')
-    t3=read('Table3_and_extensions').loc[['V11','V11_LSEG','strict','outside','no_loans']]
+    t3=read('Table3_and_extensions').loc[['full_panel','lseg_only','strict','outside','no_loans']]
     dump(t3,'Table_3')
     m=read('Table4')
     m.loc['forecasts']=[(x.target==int(i)).sum() if i!='pooled' else len(x) for i in m.columns]
